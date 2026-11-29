@@ -32,6 +32,7 @@
 	Add Stitched Sequence…	クリップをつないで追加…
 	Add this preset as an additional output target on selected job(s)	選択したジョブに、このプリセットの出力を追加
 	Add Watch Folder…	監視するフォルダーを追加…
+	All releases are listed at	すべてのリリースはこちらにあります:
 	All types	すべての種類
 	Appearance & Theme	外観とテーマ
 	Application command {command} is not registered.	アプリのコマンド {command} は登録されていません。
@@ -49,10 +50,15 @@
 	Automatically encode watch folders	監視フォルダーのファイルを自動的にエンコード
 	Back	戻る
 	Broadcast & Production	放送・制作
+	by {developer}	開発: {developer}
 	Canceled	キャンセル済み
 	Cannot apply video presets to audio-only files (MP3/WAV/FLAC)	音声だけのファイル（MP3/WAV/FLAC）にはビデオのプリセットを適用できません
 	Cannot apply video presets to Document / Vector files without rasterization	文書やベクターのファイルには、ラスタライズしないとビデオのプリセットを適用できません
+	Cannot auto-update this installation type. Please download manually.	このインストール形式は自動で更新できません。手動でダウンロードしてください。
+	Check Again	もう一度確認
 	Check for Updates…	更新を確認…
+	Check Now	今すぐ確認
+	Checking for updates…	更新を確認中…
 	Clear Finished	終了したジョブをクリア
 	Clear Finished Jobs	終了したジョブをクリア
 	Click to choose preset; double-click for settings	クリックでプリセットを選択、ダブルクリックで設定
@@ -70,6 +76,7 @@
 	Could not list presets: {error}	プリセットの一覧を取得できませんでした: {error}
 	Could not open {url}: {error}	{url} を開けませんでした: {error}
 	Could not show the log files: {error}	ログファイルを表示できませんでした: {error}
+	Couldn't start the update ({error})	更新を開始できませんでした（{error}）
 	CPU threads	CPU スレッド数
 	Create a new folder in this directory	このフォルダーに新しいフォルダーを作成
 	Create custom encoding preset	カスタムのエンコードプリセットを作成
@@ -128,6 +135,7 @@
 	From F{frame}	F{frame} から
 	Full source	ソース全体
 	General Options	一般オプション
+	GitHub's request limit was reached. Try again later.	GitHub のリクエストの上限に達しました。しばらくしてからもう一度お試しください。
 	GPU Memory / VRAM Budget:	GPU メモリー / VRAM の割り当て:
 	Hardware codecs	ハードウェア対応コーデック
 	Hardware encoder	ハードウェアエンコーダー
@@ -140,6 +148,7 @@
 	Increment output file names if file exists	同名のファイルがある場合は連番を付ける
 	Inspect Export Settings	書き出し設定を確認
 	Inspect Settings…	設定を確認…
+	Installing…	インストール中…
 	Interface Theme:	表示テーマ:
 	Invalid range	範囲が不正
 	Keyboard shortcuts restored to defaults.	キーボードショートカットを既定に戻しました。
@@ -196,6 +205,7 @@
 	Queue: {jobs} jobs ({finished} finished) · Watch Folders: {watching} active	キュー: ジョブ {jobs} 件（{finished} 件完了）・監視フォルダー: {watching} 件が有効
 	Queued	待機中
 	Quit encoderCraft	encoderCraft を終了
+	Release Notes	リリースノート
 	Remaining {time}	残り {time}
 	Remove completed items from queue on exit	終了時に完了した項目をキューから削除
 	Remove finished jobs from queue	終了したジョブをキューから削除
@@ -219,13 +229,17 @@
 	Reset to Default Columns	列を既定に戻す
 	Reset to Defaults	既定値に戻す
 	Reset Workspace	ワークスペースをリセット
+	Restart to Update	再起動して更新
 	Reveal in Finder / Explorer	Finder / エクスプローラーで表示
 	Reveal Log Files…	ログファイルを表示…
 	Reveal Output in File Manager	出力をファイルマネージャーで表示
 	Reveal Source in File Manager	ソースをファイルマネージャーで表示
 	Same as source directory	ソースと同じフォルダー
+	Save and Update	保存して更新
+	Save or close your open work first; the update restarts the app.	先に作業中のものを保存するか閉じてください。更新するとアプリが再起動します。
 	Save Workspace As	ワークスペースに名前を付けて保存
 	Save Workspace As…	ワークスペースに名前を付けて保存…
+	Saving your work…	作業を保存しています…
 	Search presets…	プリセットを検索…
 	Segment	セグメント
 	Select All Jobs	すべてのジョブを選択
@@ -258,6 +272,11 @@
 	Target Rate	目標ビットレート
 	That key cannot be used as a shortcut.	そのキーはショートカットに使えません。
 	The transcode queue is empty.	キューは空です。
+	The update check failed.	更新の確認に失敗しました。
+	The update could not be installed: {reason}	更新をインストールできませんでした: {reason}
+	The update failed unexpectedly.	更新が予期せず失敗しました。
+	The update is installed. Close {app} to finish; it restarts by itself.	更新をインストールしました。{app} を閉じると完了し、自動で再起動します。
+	The update stopped unexpectedly.	更新が予期せず停止しました。
 	Theme: Dark	テーマ: ダーク
 	Theme: High Contrast	テーマ: ハイコントラスト
 	Theme: Light	テーマ: ライト
@@ -272,6 +291,10 @@
 	Toggle System Presets	システムプリセットの表示を切り替え
 	Toggle User Presets	ユーザープリセットの表示を切り替え
 	Trimmed Length	トリム後の長さ
+	Update and Restart	更新して再起動
+	Update available	更新があります
+	Update ready. Close {app} to install it.	更新の準備ができました。{app} を閉じるとインストールされます。
+	Updates have not been checked yet.	更新はまだ確認していません。
 	Use the system title bar (applies after restart)	OS 標準のタイトルバーを使う（再起動後に反映）
 	User Presets & Groups	ユーザープリセットとグループ
 	User-Installable Codec Providers	追加できるコーデックプロバイダー
@@ -283,7 +306,12 @@
 	Warning: this output path is shared by another job and will be overwritten!	警告: この出力パスはほかのジョブと同じため、上書きされます！
 	Watch Folders	監視フォルダー
 	Web Video & Streaming	Web ビデオ・ストリーミング
+	What's New	新機能
 	workers	ワーカー
+	{app} updated to {version}.	{app} を {version} に更新しました。
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} はランチャーで選んだバージョンに従うため、自動では更新しません。
+	{app} {running} is the newest version.	{app} {running} は最新のバージョンです。
+	{app} {version} is available. You have {running}.	{app} {version} が利用できます。今のバージョンは {running} です。
 	{done} of {total} items processed	{total} 件中 {done} 件を処理済み
 	{items} ({selected} selected)	{items}（{selected} 個を選択）
 	{label} set to {shortcut}.	{label} を {shortcut} に設定しました。
