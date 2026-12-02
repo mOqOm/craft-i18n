@@ -16,6 +16,7 @@
 	(No user presets created yet. Click 'New' above to create one.)	（ユーザープリセットはまだありません。上の「新規」をクリックして作成してください。）
 	({count} destination files)	（出力ファイル {count} 個）
 	({count} outputs)	（出力 {count} 個）
+	+ Add Output Preset Target…	+ 出力プリセットのターゲットを追加…
 	+ New Folder	+ 新しいフォルダー
 	-1.0 dBFS (4x Oversampled Brickwall)	-1.0 dBFS（4 倍オーバーサンプリングのブリックウォール）
 	16-bit Integer	16ビット整数
@@ -58,8 +59,10 @@
 	[TIME-CODE OVERLAY]	[タイムコードのオーバーレイ]
 	[VIDEO LIMITER]	[ビデオリミッター]
 	[WATERMARK]	[透かし]
+	A pure-Rust, universal media transcoding & batch queue system.	Rust だけで書かれた、汎用のメディア変換とバッチキューのシステムです。
 	About encoderCraft	encoderCraft について
 	Activate Workspace	ワークスペースを切り替え
+	Active	有効
 	Add Entire Folder to Queue… (Cmd+Shift+I)	フォルダーごとキューに追加… (Cmd+Shift+I)
 	Add Folder to Queue…	フォルダーをキューに追加…
 	Add Media Files…	メディアファイルを追加…
@@ -71,19 +74,26 @@
 	Add Stitched Sequence…	クリップをつないで追加…
 	Add this preset as an additional output target on selected job(s)	選択したジョブに、このプリセットの出力を追加
 	Add Watch Folder…	監視するフォルダーを追加…
+	Add Your First Watch Folder…	最初の監視フォルダーを追加…
 	Advanced Video Settings	ビデオの詳細設定
 	Album (xmpDM:album):	アルバム (xmpDM:album):
+	All batch transcode queue jobs completed successfully!	キューのすべてのジョブが正常に完了しました！
 	All layers	すべてのレイヤー
 	All releases are listed at	すべてのリリースはこちらにあります:
 	All sequences ({count})	すべてのシーケンス ({count})
 	All types	すべての種類
+	Allow	許可
 	Appearance & Theme	外観とテーマ
 	Application command {command} is not registered.	アプリのコマンド {command} は登録されていません。
 	Apply 3D LUT (.cube, .3dl, .look):	3D LUT を適用 (.cube, .3dl, .look):
 	Apply Preset	プリセットを適用
 	Apply Preset to Selected Jobs	選択したジョブにプリセットを適用
 	Apply selected preset to queue (double-click)	選択したプリセットをキューに適用（ダブルクリック）
+	Approve Lossy Conversion	劣化を伴う変換の承認
+	Archive (timestamped)	アーカイブ（日時付き）
+	Archive (Timestamped)	アーカイブ（日時付き）
 	Artist / Creator (dc:creator):	アーティスト / 作成者 (dc:creator):
+	Assigned Preset	割り当てたプリセット
 	Audio (Full Fidelity Broadcast)	オーディオ（高忠実度、放送向け）
 	Audio Channels	オーディオチャンネル
 	Audio Codec:	オーディオコーデック:
@@ -93,6 +103,8 @@
 	Audio:	オーディオ:
 	Auto (Default)	自動（既定）
 	Auto Computer Shutdown	自動シャットダウン
+	Auto-Encode: Active	自動エンコード: 有効
+	Auto-Encode: Paused	自動エンコード: 一時停止中
 	Auto-Rename Collisions	重複する名前を自動で変更
 	Auto-start queue when media is added	メディアを追加したらキューを自動的に開始
 	Automatically append unique increment counters (_1, _2) to colliding destinations	重複する出力先に連番（_1、_2）を自動で付けます
@@ -115,7 +127,9 @@
 	Burn Captions into Video (Open Captions)	キャプションを映像に焼き込む（オープンキャプション）
 	by {developer}	開発: {developer}
 	CAD Layers	CAD のレイヤー
+	Cancel Shutdown	シャットダウンを中止
 	Canceled	キャンセル済み
+	Cancelled	キャンセル済み
 	Cannot apply video presets to audio-only files (MP3/WAV/FLAC)	音声だけのファイル（MP3/WAV/FLAC）にはビデオのプリセットを適用できません
 	Cannot apply video presets to Document / Vector files without rasterization	文書やベクターのファイルには、ラスタライズしないとビデオのプリセットを適用できません
 	Cannot auto-update this installation type. Please download manually.	このインストール形式は自動で更新できません。手動でダウンロードしてください。
@@ -123,38 +137,66 @@
 	Captions	キャプション
 	CBR (Constant Bitrate)	CBR（固定ビットレート）
 	Center (1:1)	中央（1:1）
+	Change Output…	出力先を変更…
 	Channels:	チャンネル:
 	Check Again	もう一度確認
 	Check for Updates…	更新を確認…
 	Check Now	今すぐ確認
 	Checking for updates…	更新を確認中…
 	Choose Destination Directory	出力先のフォルダーを選択
+	Choose Stitched Output File	連結したシーケンスの出力ファイルを選択
+	Clean-Room Adobe Media Encoder Parity	Adobe Media Encoder と同等の機能をクリーンルームで実装
+	Clear filter	絞り込みを解除
 	Clear Finished	終了したジョブをクリア
 	Clear Finished Jobs	終了したジョブをクリア
 	Clear In/Out mark points (Alt+X)	イン点とアウト点を消去します (Alt+X)
+	Clear Log	ログを消去
 	Click to choose preset; double-click for settings	クリックでプリセットを選択、ダブルクリックで設定
 	Clip	クリップ
 	Clip Level:	クリップレベル:
+	Clips in Sequence Order ({count})	シーケンスの順のクリップ ({count})
 	Closed Captions & Subtitles	クローズドキャプションと字幕
 	Codec Providers	コーデックプロバイダー
 	Command '{command}' failed: {error}	コマンド「{command}」が失敗しました: {error}
 	Command '{command}' has no engine binding.	コマンド「{command}」に対応するエンジンのコマンドがありません。
 	Command '{command}' returned an invalid job specification: {error}	コマンド「{command}」が不正なジョブ仕様を返しました: {error}
+	Completed	完了
+	Completed and failed batch jobs will appear here.	完了したジョブと失敗したジョブがここに表示されます。
 	Composer / Songwriter (xmpDM:composer):	作曲者 / ソングライター (xmpDM:composer):
 	Composition	コンポジション
+	Configure destination and order for stitched sequence transcode:	連結したシーケンスを変換するときの出力先と順序を設定します:
 	Confirm starting with duplicate destinations?	出力先が重複したまま開始しますか？
 	Consecutive B-Frames:	連続する B フレーム:
 	Constant Quality	品質固定
 	Container:	コンテナー:
+	Conversion refused; choice saved for these format pairs.	変換を拒否しました。この形式の組み合わせについての選択を保存しました。
+	Conversion refused; job was not queued.	変換を拒否しました。ジョブはキューに追加していません。
+	Copy formatted log text to clipboard	ログを表の形のテキストでクリップボードにコピー
 	Copy Output Path	出力のパスをコピー
 	Copy Report	レポートをコピー
 	Copy Source Path	ソースのパスをコピー
+	Copy to Clipboard	クリップボードにコピー
 	Copy width, height, and frame rate directly from the source media	幅、高さ、フレームレートをソースのメディアからそのまま使います
 	Copyright Notice (dc:rights):	著作権表示 (dc:rights):
+	Could not add watch folder: {error}	監視フォルダーを追加できませんでした: {error}
+	Could not clear log: {error}	ログを消去できませんでした: {error}
 	Could not export job settings: {error}	ジョブの設定を書き出せませんでした: {error}
 	Could not list presets: {error}	プリセットの一覧を取得できませんでした: {error}
+	Could not load favorites: {error}	お気に入りを読み込めませんでした: {error}
+	Could not load preferences: {error}	環境設定を読み込めませんでした: {error}
+	Could not load the encoding log: {error}	エンコードログを読み込めませんでした: {error}
+	Could not load watch folders: {error}	監視フォルダーを読み込めませんでした: {error}
 	Could not open {url}: {error}	{url} を開けませんでした: {error}
+	Could not prepare stitched job: {error}	連結するジョブを準備できませんでした: {error}
+	Could not queue job: {error}	ジョブをキューに追加できませんでした: {error}
+	Could not save conversion choice: {error}	変換についての選択を保存できませんでした: {error}
+	Could not save favorite folders: {error}	お気に入りのフォルダーを保存できませんでした: {error}
+	Could not save keyboard shortcuts: {error}	キーボードショートカットを保存できませんでした: {error}
+	Could not save preferences: {error}	環境設定を保存できませんでした: {error}
+	Could not save watch folders: {error}	監視フォルダーを保存できませんでした: {error}
+	Could not save workspaces: {error}	ワークスペースを保存できませんでした: {error}
 	Could not show the log files: {error}	ログファイルを表示できませんでした: {error}
+	Could not update job: {error}	ジョブを更新できませんでした: {error}
 	Couldn't start the update ({error})	更新を開始できませんでした（{error}）
 	CPU threads	CPU スレッド数
 	Create a new folder in this directory	このフォルダーに新しいフォルダーを作成
@@ -166,17 +208,24 @@
 	Custom Codec	カスタムコーデック
 	Custom Export Settings…	カスタムの書き出し設定…
 	Custom Export Settings… (Cmd+E)	カスタムの書き出し設定… (Cmd+E)
+	Custom target directory	ターゲットごとの出力フォルダー
 	Date Modified	更新日時
 	Default Channels:	既定のチャンネル:
 	Default Output Directory:	既定の出力フォルダー:
 	Default Sample Rate:	既定のサンプルレート:
 	Deinterlace:	インターレース解除:
 	Delete Preset	プリセットを削除
+	Delete source	ソースを削除
+	Delete Source	ソースを削除
 	Delete the selected user preset	選択したユーザープリセットを削除
+	Delete watch folder	監視フォルダーを削除
+	Deleted '{name}'	「{name}」を削除しました
 	Description (dc:description):	説明 (dc:description):
+	Designed for seamless ArtCraft upstream integration.	ArtCraft にそのまま組み込めるように設計されています。
 	Desktop	デスクトップ
 	Destination Collision: {count} output path(s) will overwrite each other!	出力先の衝突: {count} 個の出力パスが互いに上書きされます！
 	Destination Folder:	出力先フォルダー:
+	Destination Output File:	出力ファイル:
 	Detected Device: {device}	検出したデバイス: {device}
 	Disable	無効にする
 	Disabled: Preset is incompatible with source media stream type	無効: プリセットがソースのメディアの種類に対応していません
@@ -185,14 +234,17 @@
 	Discrete Mono Tracks	個別のモノラルトラック
 	Do Nothing	何もしない
 	Document & Publishing	文書・出版
+	Don't ask again for these exact format pairs	この形式の組み合わせでは次から確認しない
 	Downloads	ダウンロード
 	Drag and drop media files, use File > Add Media Files…, or pick from Presets to begin.	メディアファイルをドラッグ＆ドロップするか、「ファイル > メディアファイルを追加…」を使うか、プリセットから選んで始めてください。
 	Drive {name}	ドライブ {name}
 	Drives & Volumes	ドライブとボリューム
 	Drop compatible provider bundles into ~/.config/encodercraft/providers/ to install.	対応するプロバイダーのバンドルを ~/.config/encodercraft/providers/ に置くとインストールされます。
+	Drop media onto the workspace to add it to the queue.	メディアをワークスペースにドロップすると、キューに追加されます。
 	Duplicate output target	出力ターゲットを複製
 	Duplicate Selected	選択した項目を複製
 	Duplicate selected job(s) (Cmd+D)	選択したジョブを複製 (Cmd+D)
+	Duration	所要時間
 	EBU R128 / ITU-R BS.1770 Loudness Normalization	EBU R128 / ITU-R BS.1770 ラウドネスの正規化
 	Effects, Overlays & 3D LUTs	効果、オーバーレイ、3D LUT
 	Elapsed {time}	経過 {time}
@@ -201,17 +253,23 @@
 	encoderCraft on GitHub	GitHub の encoderCraft
 	encoderCraft Preferences	encoderCraft の環境設定
 	Encoding	エンコード
+	Encoding Activity Log	エンコードのアクティビティログ
+	Erase all transcode log entries	変換の記録をすべて消去
+	Error: {error}	エラー: {error}
 	Est. File Size: {size} MB ({duration} at {bitrate} kbps)	推定ファイルサイズ: {size} MB（{duration}、{bitrate} kbps）
 	ETA	残り時間
 	Export Audio	オーディオを書き出す
 	Export External Sidecar .xmp File	外部のサイドカー .xmp ファイルを書き出す
+	Export Job Settings	ジョブの設定を書き出し
+	Export Preset:	書き出しプリセット:
 	Export Presets	プリセットを書き出し
 	Export Settings	書き出し設定
 	Export Settings…	書き出し設定…
 	Export Settings… (Cmd+E)	書き出し設定… (Cmd+E)
-	Export user presets as an encoderCraft preset bundle	ユーザープリセットを encoderCraft のプリセットバンドルとして書き出す
+	Export user presets as an encoderCraft preset bundle	ユーザープリセットを encoderCraft のプリセット集として書き出す
 	Export Video	ビデオを書き出す
 	Exported job settings to {path}	ジョブの設定を {path} に書き出しました
+	Exported {count} preset(s)	プリセットを {count} 個書き出しました
 	External out-of-process codec engines. Providers run in isolated processes with explicit user enablement (ADR 0002).	別プロセスで動く外部のコーデックエンジンです。プロバイダーは分離されたプロセスで動き、ユーザーが明示的に有効にしたときだけ使われます（ADR 0002）。
 	Failed	失敗
 	Failed to create folder: {error}	フォルダーを作成できませんでした: {error}
@@ -219,6 +277,7 @@
 	Favorite Folder failed: {error}	お気に入りに追加できませんでした: {error}
 	Favorite Folder returned invalid data: {error}	お気に入りのフォルダーが不正なデータを返しました: {error}
 	Fill (crop)	フィル（切り抜き）
+	Filter:	絞り込み:
 	Fit (letterbox)	フィット（レターボックス）
 	FLAC Compression Level:	FLAC の圧縮レベル:
 	Flip:	反転:
@@ -228,6 +287,7 @@
 	Format Guard: {warning}	形式チェック: {warning}
 	Format:	形式:
 	Forward	進む
+	Found & queued {count} settled media files.	書き込みの終わったメディアファイルを {count} 個見つけて、キューに追加しました。
 	Frame Rate	フレームレート
 	Frame Rate (fps):	フレームレート (fps):
 	Frame Size	フレームサイズ
@@ -252,8 +312,10 @@
 	Image Layers	画像のレイヤー
 	Image Quality (1-100):	画質 (1-100):
 	Image Watermark Overlay	画像の透かし
-	Import an encoderCraft preset bundle (.json)	encoderCraft のプリセットバンドル（.json）を読み込む
+	Immediately scan watch folders for settled media files	監視フォルダーをすぐにスキャンして、書き込みの終わったメディアファイルを探す
+	Import an encoderCraft preset bundle (.json)	encoderCraft のプリセット集（.json）を読み込む
 	Import Presets	プリセットを読み込み
+	Imported {count} preset(s)	プリセットを {count} 個読み込みました
 	In {number}	入力 {number}
 	In {time}	イン {time}
 	In/Out Range	イン/アウトの範囲
@@ -277,10 +339,13 @@
 	Keyframe Distance (GOP):	キーフレームの間隔 (GOP):
 	L:	左:
 	Largest frame	最大フレームサイズ
+	Leave in place	そのまま残す
 	Lip-Sync / Audio Delay:	リップシンク / オーディオの遅延:
 	Local Storage	ローカルストレージ
 	Lock Aspect Ratio (16:9)	縦横比を固定 (16:9)
 	Log folder	ログフォルダー
+	Lossy conversion approved and queued.	劣化を伴う変換を許可し、キューに追加しました。
+	Lossy conversion approved; job settings updated.	劣化を伴う変換を許可し、ジョブの設定を更新しました。
 	Loudness	ラウドネス
 	Lower Field First	下位フィールド優先
 	Margins:	余白:
@@ -297,9 +362,14 @@
 	minutes	分
 	Mono (1 Channel)	モノラル（1 チャンネル）
 	Mono (1.0)	モノラル（1.0）
+	Move earlier in sequence	シーケンスの前へ移動
 	Move failed: {error}	移動できませんでした: {error}
+	Move later in sequence	シーケンスの後ろへ移動
 	Move Selected Down	選択した項目を下へ移動
 	Move Selected Up	選択した項目を上へ移動
+	Move to /Source/	/Source/ に移動
+	Move to _errors	_errors に移動
+	Move to _processed	_processed に移動
 	Move to Parent Folder	親フォルダーへ移動
 	Movies	ムービー
 	Multichannel Audio Stems:	マルチチャンネルのオーディオステム:
@@ -310,12 +380,18 @@
 	New Folder…	新しいフォルダー…
 	New Name:	新しい名前:
 	nits (SDR standard: 100)	nit（SDR の標準: 100）
+	No default layout is available for workspace '{name}'.	ワークスペース「{name}」には既定のレイアウトがありません。
 	No external codec providers currently enabled.	有効になっている外部コーデックプロバイダーはありません。
 	No job selected for inspection.	確認するジョブが選択されていません。
 	No layers were found in this source.	このソースにレイヤーは見つかりませんでした。
+	No matching log entries found for current filter.	今の絞り込みに一致する記録はありません。
 	No matching presets found.	一致するプリセットがありません。
+	No media item is available to add.	追加できるメディアがありません。
 	No pages were found in this source.	このソースにページは見つかりませんでした。
 	No sequences were found in this source.	このソースにシーケンスは見つかりませんでした。
+	No transcode events logged yet.	まだ変換の記録はありません。
+	No Watch Folders Configured	監視フォルダーが設定されていません
+	No workspace is available.	使えるワークスペースがありません。
 	None (Master Mix Only)	なし（マスターミックスのみ）
 	None yet	まだありません
 	Not assigned	未割り当て
@@ -330,9 +406,12 @@
 	Opus Application:	Opus の用途:
 	Out {number}	出力 {number}
 	OUTPUT	出力
+	Output Destination	出力先
 	Output File	出力ファイル
 	Output Name:	出力名:
+	Output Path	出力パス
 	Output Preview with Target Scaling	出力サイズに合わせた出力のプレビュー
+	Output Target Presets (1-to-N Routing):	出力ターゲットのプリセット（1 対 N の振り分け）:
 	Page Range	ページ範囲
 	Pages {first}–{last}	{first}–{last} ページ
 	Parallel render concurrency:	並列レンダリングの数:
@@ -349,9 +428,12 @@
 	Planar YUV 4:4:4 12-bit (ProRes 4444 Master)	プレーナー YUV 4:4:4 12ビット（ProRes 4444 マスター）
 	Play chime when finished encoding	エンコード完了時に音で知らせる
 	Play in Default Media Player	既定のメディアプレーヤーで再生
+	Post-Action	処理後の動作
 	Post-Encode Action:	エンコード後の動作:
 	Prefix:	接頭辞:
 	Preset Browser	プリセットブラウザー
+	Preset bundle	プリセット集
+	Preset is incompatible with the selected source media.	このプリセットは、選択したソースのメディアに対応していません。
 	Preset list returned invalid data: {error}	プリセットの一覧が不正なデータを返しました: {error}
 	Preset Name	プリセット名
 	Press a key…	キーを押してください…
@@ -367,12 +449,14 @@
 	Queue item '{job}' is no longer available.	キューの項目「{job}」はもうありません。
 	Queue: {jobs} jobs ({finished} finished) · Watch Folders: {watching} active	キュー: ジョブ {jobs} 件（{finished} 件完了）・監視フォルダー: {watching} 件が有効
 	Queued	待機中
+	Queued {queued} of {count} settled files; {failed} could not be queued. First error: {error}	書き込みの終わったファイル {count} 個のうち {queued} 個をキューに追加しました。{failed} 個は追加できませんでした。最初のエラー: {error}
 	Quit encoderCraft	encoderCraft を終了
 	R:	右:
 	Range: 0 – frame {last}	範囲: 0 – {last} フレーム目
 	Range: Entire Sequence	範囲: シーケンス全体
 	Range: Frame {first} – Frame {last}	範囲: {first} – {last} フレーム目
 	Range: In @ frame {frame}	範囲: {frame} フレーム目から
+	Refuse	拒否
 	Release Notes	リリースノート
 	Remaining {time}	残り {time}
 	Remove completed items from queue on exit	終了時に完了した項目をキューから削除
@@ -381,6 +465,8 @@
 	Remove output target	出力ターゲットを削除
 	Remove Selected	選択した項目を削除
 	Remove selected job(s) (Delete)	選択したジョブを削除 (Delete)
+	Remove selected watch folder	選択した監視フォルダーを削除
+	Remove target	ターゲットを削除
 	Rename failed: {error}	名前を変更できませんでした: {error}
 	Rename Item	名前の変更
 	Rename Workspace	ワークスペースの名前を変更
@@ -416,12 +502,23 @@
 	Saving your work…	作業を保存しています…
 	Scale filter:	拡大・縮小のフィルター:
 	Scale mode:	拡大・縮小の方法:
+	Scan error: {error}	スキャンのエラー: {error}
+	Scan Now	今すぐスキャン
 	SDR Conform (Tone-map HDR10 / HLG to Rec.709)	SDR 変換（HDR10 / HLG を Rec.709 にトーンマッピング）
+	Search by clip, preset, or status…	クリップ、プリセット、状態で検索…
 	Search presets…	プリセットを検索…
 	Segment	セグメント
 	Select All Jobs	すべてのジョブを選択
+	Select an incoming directory to monitor	監視する受け取り用のフォルダーを選択
 	Select Change, then press the shortcut you want.	「変更」を押してから、割り当てたいキーを押してください。
+	Select Clips to Stitch Together	連結するクリップを選択
 	Select Default Output Directory	既定の出力フォルダーを選択
+	Select Directory to Watch	監視するフォルダーを選択
+	Select Folder to Add to Queue	キューに追加するフォルダーを選択
+	Select Media Files	メディアファイルを選択
+	Select Output Directory	出力先のフォルダーを選択
+	Select Target Output Subdirectory	ターゲットの出力サブフォルダーを選択
+	Select Watch Folder to Monitor	監視するフォルダーを選択
 	Sequence / Composition	シーケンス / コンポジション
 	Set Destination Directory…	出力先フォルダーを設定…
 	Set In (I)	イン点を設定 (I)
@@ -432,9 +529,12 @@
 	Showing the first 20000 items of this folder	このフォルダーの最初の 20000 項目を表示しています
 	Shut down the computer when the queue finishes	キューが終わったらコンピューターをシャットダウン
 	Shut the computer down 60 seconds after the queue finishes; you can cancel the countdown	キューが終わった60秒後にコンピューターをシャットダウンします。カウントダウン中は取り消せます
+	Shutdown failed	シャットダウンできませんでした
 	Social Media	ソーシャルメディア
 	Soft Knee:	ソフトニー:
 	SOURCE	ソース
+	Source Archiving / Post-Action:	ソースの保管 / 処理後の動作:
+	Source Clip	ソースのクリップ
 	Source Cropping	ソースの切り抜き
 	Source Name	ソース名
 	Source Preview (Loading / Standby)	ソースのプレビュー（読み込み中 / 待機中）
@@ -455,11 +555,14 @@
 	Stereo Pairs	ステレオペア
 	Still Image & Sequences	静止画・連番
 	Still Image Settings	静止画の設定
+	Stitch into Queue	連結してキューに追加
+	Stitch Selected Clips into Sequence	選択したクリップを 1 つのシーケンスに連結
 	Stitch Selected Clips…	選択したクリップを連結…
 	Stitched Sequence	つなぎ合わせたシーケンス
 	Stop batch queue (Esc)	キューを停止 (Esc)
 	Stop Queue	キューを停止
 	stops	段
+	Subfolder…	サブフォルダー…
 	Submitting Application:	送信元のアプリケーション:
 	Suffix:	接尾辞:
 	System Compatibility Report	システム互換性レポート
@@ -473,6 +576,7 @@
 	Target Rate	目標ビットレート
 	Text Opacity:	文字の不透明度:
 	That key cannot be used as a shortcut.	そのキーはショートカットに使えません。
+	The queue has finished. This computer shuts down in {seconds} s.	キューが終わりました。{seconds} 秒後にこのコンピューターをシャットダウンします。
 	The transcode queue is empty.	キューは空です。
 	The update check failed.	更新の確認に失敗しました。
 	The update could not be installed: {reason}	更新をインストールできませんでした: {reason}
@@ -484,13 +588,17 @@
 	Theme: Light	テーマ: ライト
 	Theme: Match System	テーマ: システムに合わせる
 	There is no log folder at {path} yet.	{path} にはまだログフォルダーがありません。
+	This action requires a media-item context menu.	この操作は、メディアの項目の右クリックメニューから実行してください。
+	This action requires a queue-row context menu.	この操作は、キューの行の右クリックメニューから実行してください。
 	This build includes English only.	このビルドには英語のみが含まれています。
+	This output requires irreversible video changes:	この出力には、元に戻せない映像の変更が必要です:
 	This project has several sequences; pick one or all are exported.	このプロジェクトには複数のシーケンスがあります。1つを選ばないと、すべて書き出されます。
 	Thumbnail View	サムネイル表示
 	Time Offset:	時間オフセット:
 	Timecode Overlay (SMPTE Burn-In)	タイムコードのオーバーレイ（SMPTE の焼き込み）
 	Title (dc:title):	タイトル (dc:title):
 	to	〜
+	Toggle background auto-encode	バックグラウンドでの自動エンコードを切り替え
 	Toggle category	カテゴリーの表示を切り替え
 	Toggle Favorite	お気に入りを切り替え
 	Toggle Focused Panel	フォーカス中のパネルの表示を切り替え
@@ -518,16 +626,24 @@
 	Video:	ビデオ:
 	Videos	ビデオ
 	Warning: this output path is shared by another job and will be overwritten!	警告: この出力パスはほかのジョブと同じため、上書きされます！
+	Watch folder added. Files dropped here will be automatically encoded.	監視フォルダーを追加しました。ここに置いたファイルは自動でエンコードされます。
+	Watch Folder Details:	監視フォルダーの詳細:
+	Watch folder removed.	監視フォルダーを削除しました。
 	Watch Folders	監視フォルダー
+	Watch folders automatically detect, settle, and encode files dropped into monitored directories.	監視フォルダーは、監視しているフォルダーに置かれたファイルを見つけ、書き込みが終わるのを待ってから自動でエンコードします。
+	Watch scan complete: no new settled files.	スキャンが終わりました: 書き込みの終わった新しいファイルはありません。
+	Watched Folder	監視するフォルダー
 	WAV/BWF Format Options:	WAV/BWF の形式のオプション:
 	Web Video & Streaming	Web ビデオ・ストリーミング
 	What's New	新機能
 	workers	ワーカー
+	Workspace name	ワークスペースの名前
 	Year (xmpDM:releaseDate):	年 (xmpDM:releaseDate):
 	{app} updated to {version}.	{app} を {version} に更新しました。
 	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} はランチャーで選んだバージョンに従うため、自動では更新しません。
 	{app} {running} is the newest version.	{app} {running} は最新のバージョンです。
 	{app} {version} is available. You have {running}.	{app} {version} が利用できます。今のバージョンは {running} です。
+	{count} entries recorded	記録 {count} 件
 	{done} of {total} items processed	{total} 件中 {done} 件を処理済み
 	{items} ({selected} selected)	{items}（{selected} 個を選択）
 	{label} set to {shortcut}.	{label} を {shortcut} に設定しました。
